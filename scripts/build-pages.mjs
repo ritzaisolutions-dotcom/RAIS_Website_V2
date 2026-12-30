@@ -509,7 +509,7 @@ page({
     <h2 class="section-h2">Technische Praxis-Videos</h2>
     <p class="section-sub">Einordnung zu Automation und KI für Unternehmer und den Maklerkontext. Lokales Vorschaubild, Link-out zum Video oder Kanal. Kein YouTube-Request und kein eingebetteter Player vor Ihrer Entscheidung dem Link zu folgen.</p>
     <div class="yt-list">
-      <a class="yt-thumb-link" href="https://www.youtube.com/@kevin_ritz" target="_blank" rel="noopener noreferrer">
+      <a class="yt-thumb-link" href="https://www.youtube.com/@kevin_ritz_rais" target="_blank" rel="noopener noreferrer">
         <img src="images/youtube-curated-thumb.svg" width="1280" height="720" alt="Vorschaubild: Kevin Ritz zu KI und Automation" loading="lazy">
         <div class="yt-thumb-caption">
           <strong>KI und Automation für Unternehmer</strong>
@@ -517,7 +517,7 @@ page({
         </div>
       </a>
     </div>
-    <p class="section-sub" style="margin-top:1.25rem;"><a href="https://www.youtube.com/@kevin_ritz" target="_blank" rel="noopener noreferrer">Kanal @kevin_ritz</a></p>
+    <p class="section-sub" style="margin-top:1.25rem;"><a href="https://www.youtube.com/@kevin_ritz_rais" target="_blank" rel="noopener noreferrer">Kanal @kevin_ritz_rais</a></p>
   </div>
 </section>
 `
